@@ -1,0 +1,43 @@
+@import 'tailwindcss';
+
+:root {
+  --font-dm-sans: 'DM Sans', sans-serif;
+  
+  /* Main colors */
+  --background: #ffffff;
+  --surface: #f9fafb;
+  
+  /* Sidebar colors */
+  --sidebar-bg: #030712;
+  --sidebar-text: #9ca3af;
+  --sidebar-active-bg: rgba(255, 255, 255, 0.1);
+  --sidebar-active-text: #ffffff;
+  
+  /* Accent and borders */
+  --accent: #3b6ef0;
+  --accent-foreground: #ffffff;
+  --border: #e5e7eb;
+  
+  /* Text colors */
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  
+  /* Status colors */
+  --status-active: #16a34a;
+  --status-warning: #d97706;
+  --status-danger: #dc2626;
+  --status-neutral: #9ca3af;
+}
+
+@layer base {
+  body {
+    background-color: var(--background);
+    color: var(--text-primary);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
